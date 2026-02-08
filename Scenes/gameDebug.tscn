@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://b6esqu8dwx4ed"]
+[gd_scene format=3 uid="uid://b6esqu8dwx4ed"]
 
 [ext_resource type="Material" uid="uid://c16tlwnmk0j6a" path="res://Materials/BasicTerrain.tres" id="1_jiqfd"]
 [ext_resource type="Material" uid="uid://y87l148keva" path="res://Materials/BridgeTerrain.tres" id="2_a2jc6"]
@@ -19,100 +19,100 @@ fog_light_color = Color(0.45525837, 0.5524365, 0.72514474, 1)
 fog_height = -0.4
 fog_height_density = 0.15
 
-[node name="game" type="Node3D"]
+[node name="game" type="Node3D" unique_id=301238128]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1541895343]
 environment = SubResource("Environment_80nbo")
 
-[node name="SpawnTerrain" type="CSGBox3D" parent="."]
+[node name="SpawnTerrain" type="CSGBox3D" parent="." unique_id=252035407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -5.2, 2)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Bridge1" type="CSGBox3D" parent="."]
+[node name="Bridge1" type="CSGBox3D" parent="." unique_id=61624439]
 transform = Transform3D(0.45, 0, 0, 0, 0.14999998, 0, 0, 0, 0.6091312, 3, -0.9530462, 10)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("2_a2jc6")
 
-[node name="Bridge2" type="CSGBox3D" parent="."]
+[node name="Bridge2" type="CSGBox3D" parent="." unique_id=419162954]
 transform = Transform3D(2.6077032e-08, 0, 0.6091313, 0, 0.14999999, 0, -0.45000008, 0, 4.0978193e-08, 17.123268, -0.9530462, 22.598692)
 use_collision = true
 size = Vector3(10, 10, 15)
 material = ExtResource("2_a2jc6")
 
-[node name="Bridge3" type="CSGBox3D" parent="."]
+[node name="Bridge3" type="CSGBox3D" parent="." unique_id=665349746]
 transform = Transform3D(2.6077032e-08, 0, 0.6091313, 0, 0.14999999, 0, -0.45000008, 0, 4.0978193e-08, -9.676733, -0.9530462, 28.398693)
 use_collision = true
 size = Vector3(10, 10, 15)
 material = ExtResource("2_a2jc6")
 
-[node name="Bridge4" type="CSGBox3D" parent="."]
+[node name="Bridge4" type="CSGBox3D" parent="." unique_id=1473582035]
 transform = Transform3D(-0.45000008, 0, 1.4352224e-08, 0, 0.14999999, 0, -6.4069035e-09, 0, -0.6091313, -23.976734, -0.9530462, 36.198692)
 use_collision = true
 size = Vector3(10, 10, 15.2)
 material = ExtResource("2_a2jc6")
 
-[node name="Bridge5" type="CSGBox3D" parent="."]
+[node name="Bridge5" type="CSGBox3D" parent="." unique_id=1062482952]
 transform = Transform3D(-0.45000008, 0, 1.7825462e-08, 0, 0.14999999, 0, -6.4069035e-09, 0, -0.7565411, -30.976734, -0.9530462, 16.898693)
 use_collision = true
 size = Vector3(10, 10, 15.2)
 material = ExtResource("2_a2jc6")
 
-[node name="Bridge6" type="CSGBox3D" parent="."]
+[node name="Bridge6" type="CSGBox3D" parent="." unique_id=647073363]
 transform = Transform3D(2.6077032e-08, 0, 0.8527838, 0, 0.14999999, 0, -0.45000008, 0, 5.736947e-08, -66.47674, -0.9530462, -17.80131)
 use_collision = true
 size = Vector3(10, 10, 15.2)
 material = ExtResource("2_a2jc6")
 
-[node name="Terrain1" type="CSGBox3D" parent="."]
+[node name="Terrain1" type="CSGBox3D" parent="." unique_id=389545949]
 transform = Transform3D(1.9000001, 0, 0, 0, 1, 0, 0, 0, 2.0500002, 3, -5.2, 23.2)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Terrain2" type="CSGBox3D" parent="."]
+[node name="Terrain2" type="CSGBox3D" parent="." unique_id=301922973]
 transform = Transform3D(-4.5678398e-08, 0, 2.0500002, 0, 1, 0, -1.045, 0, -8.9608356e-08, -23.800001, -5.2, 28)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Terrain3" type="CSGBox3D" parent="."]
+[node name="Terrain3" type="CSGBox3D" parent="." unique_id=1388187114]
 transform = Transform3D(-1.1990579e-07, 0, 1.3530002, 0, 1, 0, -2.7431247, 0, -5.914151e-08, -23.800001, -5.2, 53.9)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Terrain4" type="CSGBox3D" parent="."]
+[node name="Terrain4" type="CSGBox3D" parent="." unique_id=284130147]
 transform = Transform3D(-1.2881307e-07, 0, 3.4850004, 0, 1, 0, -2.9468997, 0, -1.5233421e-07, -41.5455, -5.2, -6.4415903)
 use_collision = true
 size = Vector3(15, 10, 10.6)
 material = ExtResource("1_jiqfd")
 
-[node name="Terrain5" type="CSGBox3D" parent="."]
+[node name="Terrain5" type="CSGBox3D" parent="." unique_id=1383532823]
 transform = Transform3D(1.4250001, 0, 0, 0, 1, 0, 0, 0, 1.5375001, 28.8296, -5.2, 23.2)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Terrain6" type="CSGBox3D" parent="."]
+[node name="Terrain6" type="CSGBox3D" parent="." unique_id=380695091]
 transform = Transform3D(2.272875, 0, 0, 0, 1, 0, 0, 0, 2.2831879, -84.1704, -5.2, -21.499998)
 use_collision = true
 size = Vector3(10, 10, 10)
 material = ExtResource("1_jiqfd")
 
-[node name="Bat_Mob" parent="." instance=ExtResource("3_a2jc6")]
+[node name="Bat_Mob" parent="." unique_id=1357389494 instance=ExtResource("3_a2jc6")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 2.9305527, 0.65506697, 11.018199)
 
-[node name="Player" parent="." instance=ExtResource("3_qniev")]
+[node name="Player" parent="." unique_id=1159892568 instance=ExtResource("3_qniev")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 2, 0, 2)
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1198344942]
 transform = Transform3D(1, 0, 0, 0, 0.8660255, 0.50000006, 0, -0.50000006, 0.8660255, 0, 9.1, 10.6)
 shadow_enabled = true
 
-[node name="Reticle" type="TextureRect" parent="."]
+[node name="Reticle" type="TextureRect" parent="." unique_id=621322109]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
